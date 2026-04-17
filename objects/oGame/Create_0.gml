@@ -1,5 +1,6 @@
 backgroundColor = c_white;
 
+global.lastScore = global.points;
 global.points = 0;
 pointsScale = 1;
 

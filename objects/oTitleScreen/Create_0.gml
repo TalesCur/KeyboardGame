@@ -1,10 +1,3 @@
-options = [
-    
-    option("PLAY"),
-    option("OPTIONS"),
-    option("QUIT")
-]
-
 option = function(text) constructor{
     
     myText = text;
@@ -17,3 +10,10 @@ option = function(text) constructor{
         
     }
 }
+
+options = [
+    
+    new option("PLAY"),
+    new option("OPTIONS"),
+    new option("QUIT")
+]

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"INITIALIZE",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"INITIALIZE",
+  "parent":{
+    "name":"KeyboardGame",
+    "path":"KeyboardGame.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
