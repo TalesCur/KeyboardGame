@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"sShake",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"sShake",
+  "parent":{
+    "name":"KeyboardGame",
+    "path":"KeyboardGame.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
