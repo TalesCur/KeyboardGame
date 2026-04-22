@@ -14,8 +14,9 @@ timer_decay = 200;
 lightColor = c_white;
 lightAlpha = 0;
 
+switch(global.level){
 LETTERLIST = "abcdefghijklmnopqrstuvwxyz";
-NUMBERLIST = "1234567890"
+}
 ESPECIALCHARACTERLIST= ""
 
 chooseLetter = function(){
